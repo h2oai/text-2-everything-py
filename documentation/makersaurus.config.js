@@ -4,7 +4,8 @@ module.exports = {
   url: "https://docs.h2o.ai",
   baseUrl: "/text-2-everything-py/",
   projectName: "text-2-everything-py", // Usually your repo name
-  feedbackAssignee: "oshi98", // Should be a github username
+  feedback: { enabled: false },
+  llms: true,
   includeCurrentVersion: true,
   lastVersion: 'current',
   searchFilter: "Text 2 Everything Python Documentation",
